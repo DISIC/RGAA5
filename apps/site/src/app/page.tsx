@@ -83,11 +83,11 @@ export default function HomePage() {
 				<Alert
 					className={fr.cx("fr-mt-6w")}
 					severity="info"
-					title="Version bêta"
+					title="La version 5 du RGAA est en version bêta et n'est pas encore applicable."
 					as="h2"
 					description={
 						<>
-							La version 5 du RGAA n’est pas encore applicable.{" "}
+							Elle est diffusée afin de vous permettre de vous préparer à son utilisation. Des ajustements à la marge pourront être apportés si des incohérences sont identifiées.{" "}
 							<NewWindowLink href={RGAA4_URL}>
 								Voir la version en vigueur
 							</NewWindowLink>
