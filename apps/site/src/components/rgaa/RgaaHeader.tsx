@@ -98,8 +98,8 @@ export default function RgaaHeader({ navigation: entries }: RgaaHeaderProps) {
 				serviceTagline="Référentiel général d’amélioration de l’accessibilité"
 			/>
 			<Notice
-				title="Version bêta"
-				description="La version 5 du RGAA n’est pas encore applicable."
+				title="La version 5 du RGAA est en version bêta et n'est pas encore applicable."
+				description="Elle est diffusée afin de vous permettre de vous préparer à son utilisation. Des ajustements à la marge pourront être apportés si des incohérences sont identifiées."
 				severity="info"
 				link={{
 					linkProps: { href: RGAA4_URL },
