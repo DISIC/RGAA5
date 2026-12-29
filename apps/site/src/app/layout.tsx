@@ -78,7 +78,13 @@ export default function RootLayout({ children }: { children: ReactNode }) {
 										</Badge>
 									</span>
 									<span style={{ display: "block" }}>
-										<strong>La version 5 du RGAA est en version bêta et n'est pas encore applicable.</strong> Elle est diffusée afin de vous permettre de vous préparer à son utilisation. Des ajustements à la marge pourront être apportés si des incohérences sont identifiées.
+										<strong>
+											La version 5 du RGAA est en version bêta et n'est pas
+											encore applicable.
+										</strong>{" "}
+										Elle est diffusée afin de vous permettre de vous préparer à
+										son utilisation. Des ajustements à la marge pourront être
+										apportés si des incohérences sont identifiées.
 									</span>
 									<NewWindowLink
 										href={RGAA4_URL}

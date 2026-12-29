@@ -87,7 +87,9 @@ export default function HomePage() {
 					as="h2"
 					description={
 						<>
-							Elle est diffusée afin de vous permettre de vous préparer à son utilisation. Des ajustements à la marge pourront être apportés si des incohérences sont identifiées.{" "}
+							Elle est diffusée afin de vous permettre de vous préparer à son
+							utilisation. Des ajustements à la marge pourront être apportés si
+							des incohérences sont identifiées.{" "}
 							<NewWindowLink href={RGAA4_URL}>
 								Voir la version en vigueur
 							</NewWindowLink>
